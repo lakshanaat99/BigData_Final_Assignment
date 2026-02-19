@@ -41,7 +41,7 @@ Run the cells in the notebook sequentially:
 3.  **Task 3: Feature Engineering:** Creates analytical features such as `TotalPrice` and date-based transformations.
 4.  **Task 4 & 5: MongoDB Modeling & Indexing:** Maps the data to the MongoDB schema and writes it to your Atlas cluster. This step also creates **indexes** to optimize query performance.
 5.  **Task 6: Analytics:** Executes Spark SQL and MongoDB Aggregation Pipelines to generate business insights (e.g., Top Products, Monthly Revenue).
-6.  **Task 7 Performance Optimization - To perform Partitioning strategies, Caching and persistenc and Broadcast Join (Shuffle Reduction).
+6.  **Task 7: Performance Optimization:** To perform Partitioning strategies, Caching and persistenc and Broadcast Join (Shuffle Reduction).
 7.  **Bonus Task:** Run the final section for **Frequent Item Pair Analysis** to identify market basket patterns.
 
 
@@ -50,6 +50,7 @@ Run the cells in the notebook sequentially:
 * 23ug1-0033 Chalani Kavinya
 * cit-23-02-0333 Malmi Chamudini
 * 22uf1-0309 Tharindu Lakshan
+
 
 
 
